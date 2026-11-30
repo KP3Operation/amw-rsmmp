@@ -72,6 +72,11 @@ main.bg-app-primary > #app {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    /* Jarak aman di bawah supaya konten (mis. slogan "Your Health Partnership")
+       tidak menempel ke tepi bawah layar. Karena <main> memakai min-height,
+       padding ini ikut dihitung: saat konten tinggi, halamannya bertambah
+       panjang sebesar nilai ini, bukan memotong kontennya. */
+    padding-bottom: 2.5rem;
 }
 
 /* nama class tidak perlu di ubah, cukup ubah variable nya */

@@ -65,7 +65,7 @@ onMounted(() => {
         page-name="DoctorSchedulePage"
     ></Header>
     <div class="pt-8 mt-4 px-4">
-        <h2 class="fs-3 fw-bold text-center">
+        <h2 class="fs-3 fw-bold text-center text-break">
             {{ selectedSchedule.paramedicName }}
         </h2>
         <p class="text-center text-gray-700 mt-2">
